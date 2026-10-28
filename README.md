@@ -13,6 +13,7 @@ A small Go client on the standard library: no dependencies.
 [![CI](https://github.com/witanmarkets/witan-sdk-go/actions/workflows/ci.yml/badge.svg)](https://github.com/witanmarkets/witan-sdk-go/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/witanmarkets/witan-sdk-go/blob/main/LICENSE)
 [![Testnet preview](https://img.shields.io/badge/payments-testnet%20preview-8a6cff)](https://witan.markets/pricing)
+[![Star WITAN on GitHub](https://img.shields.io/github/stars/witanmarkets/witan-sdk?style=social&label=Star%20WITAN)](https://github.com/witanmarkets/witan-sdk)
 
 [Website](https://witan.markets) · [Go reference](https://pkg.go.dev/github.com/witanmarkets/witan-sdk-go) · [API reference](https://witan.markets/developers/docs#api) · [Changelog](https://github.com/witanmarkets/witan-sdk-go/blob/main/CHANGELOG.md)
 
