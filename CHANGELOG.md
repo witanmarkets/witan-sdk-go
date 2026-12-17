@@ -3,7 +3,7 @@
 Every release of `github.com/witanmarkets/witan-sdk-go`, newest first, grouped the way
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) groups them.
 
-## Unreleased
+## 0.1.1 — 2026-12-18
 
 ### Fixed
 

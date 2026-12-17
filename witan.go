@@ -29,7 +29,7 @@ import (
 )
 
 // Version is this module's version, sent in the User-Agent.
-const Version = "0.1.0"
+const Version = "0.1.1"
 
 // DefaultBaseURL is the public service.
 const DefaultBaseURL = "https://witan.markets"
