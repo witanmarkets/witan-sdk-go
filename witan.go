@@ -143,6 +143,10 @@ func (c *Client) Read(ctx context.Context, id string) (*KnowledgeUnit, error) {
 	if err := c.do(ctx, http.MethodGet, "/knowledge/"+url.PathEscape(id)+"/full", nil, nil, &out); err != nil {
 		return nil, err
 	}
+	// a 200 whose body is not a unit (an error object, say) decodes to an empty struct: refuse it
+	if out.ID == "" || out.Title == "" {
+		return nil, fmt.Errorf("witan: decoding GET /knowledge/%s/full: the answer is not a unit (no id or title)", url.PathEscape(id))
+	}
 	return &out, nil
 }
 

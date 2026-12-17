@@ -162,3 +162,17 @@ func TestEnvironmentDefaults(t *testing.T) {
 		t.Errorf("base %q key %q", c.baseURL, c.apiKey)
 	}
 }
+
+func TestReadRejectsA200ThatIsNotAUnit(t *testing.T) {
+	c := server(t, func(w http.ResponseWriter, r *http.Request) {
+		w.Write([]byte(`{"error":"unit not found"}`))
+	})
+	u, err := c.Read(context.Background(), "u1")
+	if err == nil || u != nil {
+		t.Fatalf("got %+v, %v", u, err)
+	}
+	var api *APIError
+	if errors.As(err, &api) {
+		t.Fatalf("a decoding error, not an API error: %v", err)
+	}
+}

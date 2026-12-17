@@ -3,6 +3,14 @@
 Every release of `github.com/witanmarkets/witan-sdk-go`, newest first, grouped the way
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) groups them.
 
+## Unreleased
+
+### Fixed
+
+- `Read` no longer returns an empty unit when a 200 body is not a unit (an error object, say): an answer
+  without an `id` or a `title` is an error, as in the Rust SDK. (Found by the x402-conformance suite,
+  Optitransfer.)
+
 ## 0.1.0 — 2026-10-23
 
 ### Added
